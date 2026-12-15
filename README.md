@@ -1,6 +1,6 @@
 # AibakLuni.Portfolio
 
-Aibak Luni's animation portfolio. Live site: https://hadelaibak1.github.io/
+Aibak Luni's animation portfolio. Live site: https://aibakluni.com/
 
 Seven animated films from the YouTube channels PanoHadel and HadelFilms, with how each one was made.
 
